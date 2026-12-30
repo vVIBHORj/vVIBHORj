@@ -1,149 +1,262 @@
-<img src="https://raw.githubusercontent.com/vVIBHORj/vVIBHORj/main/assets/ascii_art.png" align="right" width="42%" alt="Halftone drawing of a classical statue deep in thought over a laptop">
+<!--
+  Design notes
+  - Single accent: violet (#8b5cf6) on GitHub-dark neutrals (#0d1117 / #161b22)
+  - Two "modes" (AI builder / product thinker) mirrored in every section
+  - Numbers over adjectives: every claim comes from the resumes
+-->
 
-# VIBe
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d1117,50:5b21b6,100:8b5cf6&text=VIBe%20&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Diet%20coke%20with%20espresso%20and%20lemon&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="VIBe banner"/>
 
-**I build AI systems and decide what's worth building.**
+<div align="center">
 
-The same person writes the LangGraph pipeline and the PRD for it. Most of what I make runs on my own laptop, on a 4 GB GPU, with no cloud API behind it.
+![Typing SVG (→ readme-typing-svg.demolab.com)](https://github.com/vVIBHORj)
 
-I'm looking for AI/ML engineering and AI product roles.
+!AI Engineer (→ img.shields.io)
+!Product (→ img.shields.io)
 
-**Start with these four**
 
-- [ADV/LAB](https://github.com/vVIBHORj/Adversarial_LLM) attacks local LLMs, then patches them
-- [OpsWingman](https://github.com/vVIBHORj/OPS_wingman) keeps AI agents away from the refund button
-- [ChatLens](https://github.com/vVIBHORj/chatlens_v2) answers questions about your chats, with receipts
-- [SWARMFORGE](https://github.com/vVIBHORj/SWARMFORGE) coordinates 100 drones against 150 threats
 
-<br clear="both">
+</div>
+<div align="center">
+<img src="https://komarev.com/ghpvc/?username=vVIBHORj&style=flat-square&color=8b5cf6&label=PROFILE+VIEWS" alt="Profile views"/>
+</div>
 
-## Top projects
 
-### [ADV/LAB](https://github.com/vVIBHORj/Adversarial_LLM): which local model holds up under attack?
+<br/>
 
-<a href="https://github.com/vVIBHORj/Adversarial_LLM"><img src="https://raw.githubusercontent.com/vVIBHORj/Adversarial_LLM/main/docs/images/live-battle.png" width="100%" alt="ADV/LAB live battle screen: a red team model's robot army attacks a target model's fortress while attack results update below"></a>
+## ⚡ TL;DR
 
-A red-team model writes prompt injections, a target model tries to survive them, and a blue-team loop proposes a fix. The fix is kept only if it blocks the attacks without breaking normal requests. You can watch it happen as a robot battle.
+> I build AI systems **and** decide what's worth building. Same person writes the LangGraph pipeline and the PRD for it.
 
-- Draws on **1,215 test cases** from four security datasets
-- Rule-based checks come first, and no model grades itself
-- In my runs, `qwen2.5:3b` scored **90.7 out of 100** and `llama3.2` scored **60**
++ Engineer  →  RAG, LLM evaluation, graph data pipelines, ML models
++ Product   →  discovery, MVP scoping, roadmaps, trust metrics, GTM
++ Mindset   →  build → break → debug → learn → repeat 🔁
+<br/>
 
-<sub>Python, FastAPI, React, TypeScript, SQLite, Ollama</sub>
-
-<br>
+## 🎛️ Two Modes, One Brain
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/vVIBHORj/OPS_wingman"><img src="https://raw.githubusercontent.com/vVIBHORj/OPS_wingman/main/docs/images/02_governance_approvals.png" width="100%" alt="OpsWingman approval queue showing high-risk actions waiting for a supervisor"></a>
+### 🧠 Builder mode
+**What I ship**
 
-### [OpsWingman](https://github.com/vVIBHORj/OPS_wingman)
-
-**The AI proposes. Ordinary code decides.**
-
-An operations center for online stores that brings orders, payments, shipping and support together. An agent can suggest a refund or a cancellation, but policy rules check it and risky actions wait for a human.
-
-- **255 passing tests** in the backend suite
-- Policy citations attached to approval requests
-
-<sub>FastAPI, Next.js, PostgreSQL, pgvector, Docker</sub>
+- 🔎 Corrective-RAG pipelines with groundedness checks
+- 🕸️ Fault-tolerant data systems on **Neo4j**
+- 🧪 LLM evaluation & cost/quality routing
+- 🗣️ NLP for code-mixed (Hinglish) text
+- 📉 Bayesian / Kalman-filter trust scoring
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/vVIBHORj/SWARMFORGE"><img src="https://raw.githubusercontent.com/vVIBHORj/SWARMFORGE/main/runs/benchmarks/viewer_screenshot.png" width="100%" alt="SWARMFORGE 3D viewer with defending drones intercepting incoming threats above two domed bases"></a>
+### 🚀 Product mode
+**How I decide**
 
-### [SWARMFORGE](https://github.com/vVIBHORj/SWARMFORGE)
-
-**A drone-swarm defense simulator with a live 3D view.**
-
-GPU physics, Kalman tracking and multi-agent reinforcement learning, compared against classical methods. It is a purely synthetic simulation.
-
-- **82.8%** intercepted at 100 vs 150, up from 46.5% for a greedy baseline
-- The auction algorithm and my trained policy finished about level, and I report both
-
-<sub>PyTorch, CUDA, PettingZoo, Three.js</sub>
+- 🧭 Market sizing, positioning & white-space hunting
+- 📐 PRDs, MVP scoping, ruthless prioritization
+- 🧑‍🤝‍🧑 User research & psychology-grounded UX
+- 📊 Success metrics before features
+- 🤝 Aligning eng, data & stakeholders via Jira
 
 </td>
 </tr>
 </table>
 
-### [ChatLens](https://github.com/vVIBHORj/chatlens_v2): ask your WhatsApp history a question
+<br/>
 
-Every answer cites the exact messages it came from, and ChatLens declines when the evidence isn't there. It understands Hinglish, and your chats never leave your device.
-
-I added a guard that throws out misleading evidence before the model sees it, then measured the difference on a 12-case benchmark:
-
-| | Before | After |
-|:---|---:|---:|
-| Handled correctly overall | 50.0% | **83.3%** |
-| Declined when it should | 60.0% | **100%** |
-| Average time per question | 9.19 s | **7.92 s** |
-
-<sub>LangGraph, Ollama, ChromaDB, SQLite FTS5, Streamlit</sub>
-
-## More work
-
-**AI and machine learning**
-
-| Project | What it does |
-|:---|:---|
-| [Anti-UAV Swarm](https://github.com/vVIBHORj/swarm-uav-tracking-mappo) | Three drones learn to track four evasive targets. They kept **75.8% coverage** under heavy occlusion, where rule-based baselines managed 24–52%. |
-| [LocalLLM Guard](https://github.com/vVIBHORj/LLM_GAURD) | Tests local models for speed, accuracy, safety and RAG quality, to find the ones worth running on a 4 GB GPU. |
-| [Cost-Aware LLM Router](https://github.com/vVIBHORj/cost-aware-LLM-router) | Aims to send each prompt to the cheapest model that can handle it. The 2,300-prompt benchmark and scoring are built; training the router is next. |
-
-**Security and signals**
-
-| Project | What it does |
-|:---|:---|
-| [Who Is Compromised?](https://github.com/vVIBHORj/Who_Is_Compromised_) | Western Command Challenge 1. Searched **2.8 million log rows** from 248 desktops and flagged 7 as compromised, with evidence for each. |
-| [Audio Cleanup](https://github.com/vVIBHORj/audio_cleanup) | Western Command Challenge 2. Restores noisy radio recordings and transcribes them offline, raising signal-to-noise from **4.3 to 11.2 dB**. |
-| [Onion Keyword Crawler](https://github.com/vVIBHORj/onion-keyword-crawler) | Threat-intelligence search across several `.onion` engines, built for authorized research. |
-
-**Product and design**
-
-| Project | What it does |
-|:---|:---|
-| [SANGAM](https://github.com/vVIBHORj/sangam-application) | Elder care for seniors, families and caregivers. I sized the market at **$53–58B**, scoped the MVP and built the app in React. |
-| [LIGHT](https://github.com/vVIBHORj/project-light) | A friendship and dating app for India with no swiping, match scores or infinite feed. The React Native interface comes first; the backend is planned. |
-
-**For fun**
-
-| Project | What it does |
-|:---|:---|
-| [Oil Pastel](https://github.com/vVIBHORj/oil_pastel) | Repaints a photo in oil pastel, one patch at a time, while you watch. |
-| [ASCII Arts](https://github.com/vVIBHORj/ascii_arts) | Animated campsites and lakesides, including one that moves through four seasons. |
-
-## In progress
-
-- **[SatView](https://github.com/vVIBHORj/SatView)** tells you which satellites passed over a place at a given time. The orbit engine works; finding the photos they took is next.
-- **Book Scene** turns a public-domain book into an animated ASCII picture in your terminal.
-
-## Track record
-
-- **1st place**, Ideathon 2.0, in healthcare AI
-- **4th of 450+ teams**, Smart India Hackathon
-- **89% accuracy** on a psychometric NLP model
-- **Millions of records** processed by a Neo4j pipeline that resumes where it stopped
-
-## What I work with
-
-| | |
-|:---|:---|
-| **Languages** | Python, TypeScript, C++, SQL |
-| **LLM systems** | LangGraph, LangChain, Ollama, ChromaDB, Gemini API, RAG, evaluation, red teaming |
-| **Machine learning** | PyTorch, TensorFlow, scikit-learn, LightGBM, MLflow, Weights & Biases, DVC |
-| **Data and backend** | FastAPI, PostgreSQL, Neo4j, DuckDB, SQLite, Pandas, NumPy |
-| **Frontend** | React, Next.js, React Native, Three.js |
-| **Shipping** | Docker, Kubernetes, GitHub Actions, Git, Postman |
-| **Product** | User research, market sizing, PRDs, MVP scoping, Jira, Confluence, Figma, Notion, Power BI |
-
-<br>
+## 📈 Receipts
 
 <div align="center">
 
-Fueled by Diet Coke with espresso and lemon.
+| 🎯 **89%** | 🗄️ **Millions** | 💬 **6,000+** | 🏆 **#4 / 450+** | 🥇 **1st** | 🌍 **$53–58B** |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| prediction accuracy on psychometric NLP model | records processed by a resumable Neo4j pipeline | real Hinglish messages used to validate sentiment | Smart India Hackathon team rank | Ideathon 2.0, healthcare AI | elder-care market sized for SANGAM |
 
 </div>
+
+<br/>
+
+## 🧱 Projects
+
+<details open>
+<summary><b>🧠 ChatLens — Corrective-RAG chat analyzer</b> &nbsp;·&nbsp; <i>flagship</i></summary>
+<br/>
+
+!Python (→ img.shields.io)
+!LangGraph (→ img.shields.io)
+!Ollama (→ img.shields.io)
+!Pandas (→ img.shields.io)
+
+| | |
+|---|---|
+| **🛠️ Engineering** | Fully local **CRAG** pipeline (LangGraph + Ollama) that turns WhatsApp exports into a queryable Q&A system. An LLM grader rewrites and retries weak retrievals; a second LLM pass verifies **groundedness** on every answer. |
+| **🧪 Evaluation** | Hinglish-aware sentiment via batched local-LLM calls, outperforming rule-based English lexicons across **6,000+** real code-mixed messages. |
+| **🚀 Product** | 100% offline, **zero API cost**, no data leaves the device. Analytics layer (sentiment, response time, engagement) is deterministic Pandas, fully decoupled from the LLM. |
+
+</details>
+
+<details>
+<summary><b>🛰️ SatView — what was overhead, and what did it see?</b> &nbsp;·&nbsp; <i>in progress</i></summary>
+<br/>
+
+!Ollama (→ img.shields.io)
+!Web App (→ img.shields.io)
+!Open Data (→ img.shields.io)
+
+| | |
+|---|---|
+| **🛠️ Engineering** | Enter a date, time and location and SatView shows which satellites were above that spot, plus the public imagery they captured. A local **Ollama** model sits on top to help explain what you're looking at. |
+| **📊 Data** | Built only on publicly available, free data sources. No paid APIs, no gated imagery. |
+| **🚀 Product** | One question, three inputs, one answer. A plan document covers which data is public and what the first version includes. |
+
+</details>
+
+<details>
+<summary><b>📖 Book Scene — turn a book into a living ASCII picture</b> &nbsp;·&nbsp; <i>in progress</i></summary>
+<br/>
+
+!Python (→ img.shields.io)
+!Gemini (→ img.shields.io)
+!Terminal (→ img.shields.io)
+
+| | |
+|---|---|
+| **🛠️ Engineering** | Type a book's name in the terminal and a second screen animates a colored ASCII scene of its most important person, place or object, drawn from the book's own words in sequence. Gemini handles the language side. |
+| **📐 Scoping** | Public-domain books only, so the source text is always free to use. The canvas adapts to the size of the terminal window. |
+| **🚀 Product** | Starts as a simple terminal app: ask for a book, open a second screen, build the scene. Plan first, then code. |
+
+</details>
+
+<details>
+<summary><b>⚡ Cost-Aware LLM Router</b></summary>
+<br/>
+
+!Python (→ img.shields.io)
+!FastAPI (→ img.shields.io)
+!DuckDB (→ img.shields.io)
+!LightGBM (→ img.shields.io)
+
+| | |
+|---|---|
+| **🛠️ Engineering** | Routes prompts across a **3-tier Qwen3** pool using per-model quality predictors, trained on a ~2,000-prompt benchmark (reasoning, coding, factuality). |
+| **📊 Data** | Outcome-matrix pipeline logs quality, tokens, latency and cost into a versioned **DuckDB/Parquet** telemetry store. |
+| **🚀 Product** | Benchmarked against fixed-tier, heuristic and TF-IDF routers: the question isn't "which model is best", it's "which model is *worth it* for this prompt". |
+
+</details>
+
+<details>
+<summary><b>🧓 SANGAM — Elder-care & community platform</b></summary>
+<br/>
+
+!TypeScript (→ img.shields.io)
+!Product Strategy (→ img.shields.io)
+!UX Research (→ img.shields.io)
+
+| | |
+|---|---|
+| **🧭 Strategy** | Sized a **$53–58B** market (→ **$114.6B by 2034**) and found the white space: no one pairs a clinical safety net with a real peer community. |
+| **📐 Scoping** | Phased MVP with dual senior/caregiver accounts, medication reminders, SOS alerts and a community feed. Companion-matching and video were cut on purpose to reduce onboarding complexity. |
+| **🎨 UX** | Psychology-grounded design system (vision, cognitive load, motor control, trust) turning ageing research into concrete requirements. |
+
+</details>
+
+<details>
+<summary><b>🕸️ More builds</b></summary>
+<br/>
+
+- **🔍 onion-keyword-crawler**: OSINT / threat-intel tool that searches multiple .onion engines, then recursively crawls keyword-relevant pages, with incremental JSON persistence so interrupted runs lose nothing. Built for authorized research.
+- **🛡️ Malware-analysis-system**: Feature-based ML detector with 20+ engineered features and scoring-based prioritization (Scikit-learn, MySQL).
+- **👄 Lip_Net**: Deep-learning notebook exploring lip reading from video.
+
+</details>
+
+<br/>
+
+## 🛠️ Stack
+
+<div align="center">
+
+**Languages & Data**
+
+!Python (→ img.shields.io)
+!C++ (→ img.shields.io)
+!SQL (→ img.shields.io)
+!TypeScript (→ img.shields.io)
+!Pandas (→ img.shields.io)
+!NumPy (→ img.shields.io)
+!DuckDB (→ img.shields.io)
+!Neo4j (→ img.shields.io)
+
+**AI / ML**
+
+!PyTorch (→ img.shields.io)
+!TensorFlow (→ img.shields.io)
+!scikit-learn (→ img.shields.io)
+!LangChain (→ img.shields.io)
+!LangGraph (→ img.shields.io)
+!Ollama (→ img.shields.io)
+!Gemini (→ img.shields.io)
+!FastAPI (→ img.shields.io)
+!MLflow (→ img.shields.io)
+!Docker (→ img.shields.io)
+!Kubernetes (→ img.shields.io)
+!DVC (→ img.shields.io)
+!Weights & Biases (→ img.shields.io)
+!GitHub Actions (→ img.shields.io)
+
+RAG Corrective RAG LLM Evaluation Groundedness Checking Prompt Engineering Vector DBs NLP Bayesian Inference
+
+**Product & Tools**
+
+!Jira (→ img.shields.io)
+!Confluence (→ img.shields.io)
+!Figma (→ img.shields.io)
+!Notion (→ img.shields.io)
+!Postman (→ img.shields.io)
+!Power BI (→ img.shields.io)
+!Git (→ img.shields.io)
+!Jupyter (→ img.shields.io)
+!VS Code (→ img.shields.io)
+
+Roadmapping PRDs MVP Scoping Market Sizing Competitive Analysis User Research Agile / Scrum
+
+</div>
+
+<br/>
+
+## 📊 Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=vVIBHORj&theme=tokyonight&hide_border=true&background=0d1117&ring=8b5cf6&fire=a78bfa&currStreakLabel=a78bfa" alt="GitHub streak"/>
+
+</div>
+
+<div align="center">
+<img src="https://komarev.com/ghpvc/?username=vVIBHORj&style=flat-square&color=8b5cf6&label=PROFILE+VIEWS" alt="Profile views"/>
+</div>
+
+<br/>
+
+## 🧩 Currently
+
++ Building: local-first AI systems that don't hallucinate quietly
++ Shipping: SatView (satellite lookup on free data) and Book Scene (books as ASCII art)
++ Exploring: LLM routing, evaluation and cost-quality tradeoffs
++ Learning: how great AI products get scoped, measured and shipped
++ Open to: AI/ML engineering and AI product roles
+<br/>
+
+<div align="center">
+
+<sub>
+
+☕ coffee → code  ·  💡 idea → prototype  ·  🐛 bug → lesson  ·  🚀 project → product
+</sub>
+
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:8b5cf6,50:5b21b6,100:0d1117&section=footer" width="100%" alt="footer"/>
