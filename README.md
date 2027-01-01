@@ -1,262 +1,157 @@
-<!--
-  Design notes
-  - Single accent: violet (#8b5cf6) on GitHub-dark neutrals (#0d1117 / #161b22)
-  - Two "modes" (AI builder / product thinker) mirrored in every section
-  - Numbers over adjectives: every claim comes from the resumes
--->
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/retro/hero-still.webp"><img src="assets/retro/hero.webp" width="100%" alt="Title card: Vibe, in big retro lettering. Satoru Gojo, blindfolded and smiling, raises one finger with a ball of red and blue energy at its tip, while a vortex of ASCII characters turns behind him. The more you F*** around, the more you find out."></picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d1117,50:5b21b6,100:8b5cf6&text=VIBe%20&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Diet%20coke%20with%20espresso%20and%20lemon&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="VIBe banner"/>
+<p align="center"><a href="#now-showing">Now showing</a> &nbsp;·&nbsp; <a href="#tech-stack">Tech stack</a> &nbsp;·&nbsp; <a href="#power-level">Power level</a> &nbsp;·&nbsp; <a href="#from-the-archive">From the archive</a> &nbsp;·&nbsp; <a href="#behind-the-blindfold">Behind the blindfold</a></p>
 
-<div align="center">
+<br>
 
-![Typing SVG (→ readme-typing-svg.demolab.com)](https://github.com/vVIBHORj)
+## Now showing
 
-!AI Engineer (→ img.shields.io)
-!Product (→ img.shields.io)
+<a href="https://github.com/vVIBHORj/Adversarial_LLM"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/retro/adversarial-still.webp"><img src="assets/retro/adversarial.webp" width="100%" alt="ASCII animation: a red mech fires lines like ignore previous instructions at a blue mech, and they shatter on its shield"></picture></a>
 
+### [Adversarial LLM](https://github.com/vVIBHORj/Adversarial_LLM)
 
+Local language models attack each other, and a scoreboard shows which one holds. A red team writes the injections, a blue team proposes defenses, and a defense only survives if it passes regression tests without refusing normal requests. Rules decide the verdict first, so no model ever grades itself.
 
-</div>
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=vVIBHORj&style=flat-square&color=8b5cf6&label=PROFILE+VIEWS" alt="Profile views"/>
-</div>
+**1,215 attack cases** from public benchmarks, run through Ollama on a 4 GB laptop GPU.<br>
+<sub>Python, FastAPI, React, TypeScript, SQLite, Ollama</sub>
 
-
-<br/>
-
-## ⚡ TL;DR
-
-> I build AI systems **and** decide what's worth building. Same person writes the LangGraph pipeline and the PRD for it.
-
-+ Engineer  →  RAG, LLM evaluation, graph data pipelines, ML models
-+ Product   →  discovery, MVP scoping, roadmaps, trust metrics, GTM
-+ Mindset   →  build → break → debug → learn → repeat 🔁
-<br/>
-
-## 🎛️ Two Modes, One Brain
+<br>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 Builder mode
-**What I ship**
+<a href="https://github.com/vVIBHORj/SWARMFORGE"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/retro/swarmforge-still.webp"><img src="assets/retro/swarmforge.webp" width="100%" alt="ASCII animation: interceptor drones rise from a domed base and meet falling threats in bursts of light"></picture></a>
 
-- 🔎 Corrective-RAG pipelines with groundedness checks
-- 🕸️ Fault-tolerant data systems on **Neo4j**
-- 🧪 LLM evaluation & cost/quality routing
-- 🗣️ NLP for code-mixed (Hinglish) text
-- 📉 Bayesian / Kalman-filter trust scoring
+### [SWARMFORGE](https://github.com/vVIBHORj/SWARMFORGE)
+
+A simulator where a drone swarm learns to divide up and intercept incoming threats, with GPU physics and a live 3D viewer.
+
+At 30 against 50 it intercepts **74.5%**, where a greedy strategy gets 40%. A classical auction does just as well, and the report says so.
+
+<sub>PyTorch, MAPPO, Kalman tracking, Three.js</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### 🚀 Product mode
-**How I decide**
+<a href="https://github.com/vVIBHORj/OPS_wingman"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/retro/opswingman-still.webp"><img src="assets/retro/opswingman.webp" width="100%" alt="ASCII animation: orders ride a conveyor belt. Small refunds pass the gate; one for 8,200 rupees is lifted up to a human, who approves it"></picture></a>
 
-- 🧭 Market sizing, positioning & white-space hunting
-- 📐 PRDs, MVP scoping, ruthless prioritization
-- 🧑‍🤝‍🧑 User research & psychology-grounded UX
-- 📊 Success metrics before features
-- 🤝 Aligning eng, data & stakeholders via Jira
+### [OpsWingman](https://github.com/vVIBHORj/OPS_wingman)
+
+An operations desk for online stores. The AI proposes a refund or cancellation; ordinary code checks the policy and decides.
+
+Refunds **over ₹5,000** wait for a human, with the exact policy clause attached. Backed by 255 tests.
+
+<sub>FastAPI, Next.js, PostgreSQL, pgvector, Docker</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/vVIBHORj/ChatLens-RAG"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/retro/chatlens-still.webp"><img src="assets/retro/chatlens.webp" width="100%" alt="ASCII animation: a question is typed, a Hinglish chat is scanned twice, and the answer appears with the two messages that support it"></picture></a>
+
+### [ChatLens](https://github.com/vVIBHORj/ChatLens-RAG)
+
+Ask questions about your own WhatsApp history, fully offline. It understands Hinglish.
+
+When a search comes back weak, it rewrites the question and tries again, then checks the answer against its sources. Tested on **6,000+** real messages.
+
+<sub>LangGraph, Ollama, ChromaDB, Streamlit</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/vVIBHORj/SatView"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/retro/satview-still.webp"><img src="assets/retro/satview.webp" width="100%" alt="ASCII animation: the Earth turns while two satellites circle it"></picture></a>
+
+### [SatView](https://github.com/vVIBHORj/SatView)
+
+Pick a place and a time, and see which satellites passed overhead.
+
+The orbit engine works. Matching each pass to the **open imagery** it captured comes next.
+
+<sub>FastAPI, React, Skyfield, SGP4, SQLite</sub>
 
 </td>
 </tr>
 </table>
 
-<br/>
+<br>
 
-## 📈 Receipts
+## Tech stack
 
-<div align="center">
+<p align="center">
+<img src="assets/stack/python.svg" width="92" alt="Python">
+<img src="assets/stack/typescript.svg" width="92" alt="TypeScript">
+<img src="assets/stack/cplusplus.svg" width="92" alt="C++">
+<img src="assets/stack/pandas.svg" width="92" alt="Pandas">
+<img src="assets/stack/numpy.svg" width="92" alt="NumPy">
+<img src="assets/stack/pytorch.svg" width="92" alt="PyTorch">
+<img src="assets/stack/tensorflow.svg" width="92" alt="TensorFlow">
+<img src="assets/stack/scikitlearn.svg" width="92" alt="scikit-learn">
+<img src="assets/stack/langchain.svg" width="92" alt="LangChain">
+<img src="assets/stack/langgraph.svg" width="92" alt="LangGraph">
+<img src="assets/stack/ollama.svg" width="92" alt="Ollama">
+<img src="assets/stack/fastapi.svg" width="92" alt="FastAPI">
+<img src="assets/stack/react.svg" width="92" alt="React">
+<img src="assets/stack/nextdotjs.svg" width="92" alt="Next.js">
+<img src="assets/stack/threedotjs.svg" width="92" alt="Three.js">
+<img src="assets/stack/docker.svg" width="92" alt="Docker">
+<img src="assets/stack/kubernetes.svg" width="92" alt="Kubernetes">
+<img src="assets/stack/postgresql.svg" width="92" alt="PostgreSQL">
+<img src="assets/stack/sqlite.svg" width="92" alt="SQLite">
+<img src="assets/stack/neo4j.svg" width="92" alt="Neo4j">
+<img src="assets/stack/duckdb.svg" width="92" alt="DuckDB">
+<img src="assets/stack/figma.svg" width="92" alt="Figma">
+<img src="assets/stack/jira.svg" width="92" alt="Jira">
+<img src="assets/stack/notion.svg" width="92" alt="Notion">
+</p>
 
-| 🎯 **89%** | 🗄️ **Millions** | 💬 **6,000+** | 🏆 **#4 / 450+** | 🥇 **1st** | 🌍 **$53–58B** |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| prediction accuracy on psychometric NLP model | records processed by a resumable Neo4j pipeline | real Hinglish messages used to validate sentiment | Smart India Hackathon team rank | Ideathon 2.0, healthcare AI | elder-care market sized for SANGAM |
+<p align="center"><sub>Also SQL, Power BI, and a lot of Jupyter.</sub></p>
 
-</div>
+<br>
 
-<br/>
+## Power level
 
-## 🧱 Projects
+<p align="center"><img src="assets/retro/contributions.svg" width="100%" alt="Contribution map of the last year, drawn in ASCII characters from dots for quiet days to red at-signs for the busiest"></p>
 
-<details open>
-<summary><b>🧠 ChatLens — Corrective-RAG chat analyzer</b> &nbsp;·&nbsp; <i>flagship</i></summary>
-<br/>
+<p align="center"><img src="assets/retro/stats.svg" width="100%" alt="Stats card: contributions, active days, longest streak, public projects, a weekly activity chart, and projects by main language"></p>
 
-!Python (→ img.shields.io)
-!LangGraph (→ img.shields.io)
-!Ollama (→ img.shields.io)
-!Pandas (→ img.shields.io)
+<br>
 
-| | |
-|---|---|
-| **🛠️ Engineering** | Fully local **CRAG** pipeline (LangGraph + Ollama) that turns WhatsApp exports into a queryable Q&A system. An LLM grader rewrites and retries weak retrievals; a second LLM pass verifies **groundedness** on every answer. |
-| **🧪 Evaluation** | Hinglish-aware sentiment via batched local-LLM calls, outperforming rule-based English lexicons across **6,000+** real code-mixed messages. |
-| **🚀 Product** | 100% offline, **zero API cost**, no data leaves the device. Analytics layer (sentiment, response time, engagement) is deterministic Pandas, fully decoupled from the LLM. |
+## From the archive
 
-</details>
+| Project | What it does |
+|:--|:--|
+| [**ASCII Arts**](https://github.com/vVIBHORj/ascii_arts) | Nine animated scenes drawn entirely in Python, including a great wave after Hokusai, a ray-traced black hole, and a night drive with a working radio. |
+| [**LocalLLM Guard**](https://github.com/vVIBHORj/LLM_GAURD) | Benchmarks local models for speed, accuracy and security on a 4 GB GPU, then shows which trade-offs are worth making. |
+| [**Cost-Aware LLM Router**](https://github.com/vVIBHORj/cost-aware-LLM-router) | Asks which model is worth it for this prompt, not which is best. 2,300 frozen prompts across three Qwen3 sizes. The learned router is still in progress. |
+| [**Swarm UAV Tracking**](https://github.com/vVIBHORj/swarm-uav-tracking-mappo) | Three drones learn to keep four evasive targets in view, using motion taken from 316 real Anti-UAV sequences. |
+| [**Who Is Compromised?**](https://github.com/vVIBHORj/Who_Is_Compromised_) | A forensic hunt through 2.8 million log rows from 248 desktops. Seven confirmed compromises. Built for an Indian Army Western Command challenge. |
+| [**Audio Cleanup**](https://github.com/vVIBHORj/audio_cleanup) | Pulls speech out of a noisy intercepted radio recording and transcribes it. The second Western Command challenge. |
+| [**SANGAM**](https://github.com/vVIBHORj/sangam-application) | Elder care with separate views for seniors, families and caregivers. Designed from research on ageing, with large targets and voice first. |
+| [**LIGHT**](https://github.com/vVIBHORj/project-light) | A social app for India built on small circles of 4 to 8 people. No swiping, no match scores, no exact location. |
 
-<details>
-<summary><b>🛰️ SatView — what was overhead, and what did it see?</b> &nbsp;·&nbsp; <i>in progress</i></summary>
-<br/>
+<br>
 
-!Ollama (→ img.shields.io)
-!Web App (→ img.shields.io)
-!Open Data (→ img.shields.io)
+## Behind the blindfold
 
-| | |
-|---|---|
-| **🛠️ Engineering** | Enter a date, time and location and SatView shows which satellites were above that spot, plus the public imagery they captured. A local **Ollama** model sits on top to help explain what you're looking at. |
-| **📊 Data** | Built only on publicly available, free data sources. No paid APIs, no gated imagery. |
-| **🚀 Product** | One question, three inputs, one answer. A plan document covers which data is public and what the first version includes. |
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/retro/thinker-still.webp"><img src="assets/retro/thinker.webp" width="44%" align="right" alt="ASCII animation: a Greek philosopher thinks at a glowing laptop while symbols drift up from the screen"></picture>
 
-</details>
+I like systems that can show their work: answers checked against sources, models graded by rules, decisions with a reason attached.
 
-<details>
-<summary><b>📖 Book Scene — turn a book into a living ASCII picture</b> &nbsp;·&nbsp; <i>in progress</i></summary>
-<br/>
+I also do the part before the code: sizing the market, talking to users, and cutting the MVP down to what matters.
 
-!Python (→ img.shields.io)
-!Gemini (→ img.shields.io)
-!Terminal (→ img.shields.io)
+**On the record**<br>
+Ranked 4th of 450+ teams, Smart India Hackathon<br>
+1st place, Ideathon 2.0, for healthcare AI<br>
+89% accuracy on a psychometric NLP model<br>
+Millions of records through a resumable Neo4j pipeline
 
-| | |
-|---|---|
-| **🛠️ Engineering** | Type a book's name in the terminal and a second screen animates a colored ASCII scene of its most important person, place or object, drawn from the book's own words in sequence. Gemini handles the language side. |
-| **📐 Scoping** | Public-domain books only, so the source text is always free to use. The canvas adapts to the size of the terminal window. |
-| **🚀 Product** | Starts as a simple terminal app: ask for a book, open a second screen, build the scene. Plan first, then code. |
+**Open to** AI/ML engineering and AI product roles.
 
-</details>
+<br clear="both">
 
-<details>
-<summary><b>⚡ Cost-Aware LLM Router</b></summary>
-<br/>
+<br>
 
-!Python (→ img.shields.io)
-!FastAPI (→ img.shields.io)
-!DuckDB (→ img.shields.io)
-!LightGBM (→ img.shields.io)
-
-| | |
-|---|---|
-| **🛠️ Engineering** | Routes prompts across a **3-tier Qwen3** pool using per-model quality predictors, trained on a ~2,000-prompt benchmark (reasoning, coding, factuality). |
-| **📊 Data** | Outcome-matrix pipeline logs quality, tokens, latency and cost into a versioned **DuckDB/Parquet** telemetry store. |
-| **🚀 Product** | Benchmarked against fixed-tier, heuristic and TF-IDF routers: the question isn't "which model is best", it's "which model is *worth it* for this prompt". |
-
-</details>
-
-<details>
-<summary><b>🧓 SANGAM — Elder-care & community platform</b></summary>
-<br/>
-
-!TypeScript (→ img.shields.io)
-!Product Strategy (→ img.shields.io)
-!UX Research (→ img.shields.io)
-
-| | |
-|---|---|
-| **🧭 Strategy** | Sized a **$53–58B** market (→ **$114.6B by 2034**) and found the white space: no one pairs a clinical safety net with a real peer community. |
-| **📐 Scoping** | Phased MVP with dual senior/caregiver accounts, medication reminders, SOS alerts and a community feed. Companion-matching and video were cut on purpose to reduce onboarding complexity. |
-| **🎨 UX** | Psychology-grounded design system (vision, cognitive load, motor control, trust) turning ageing research into concrete requirements. |
-
-</details>
-
-<details>
-<summary><b>🕸️ More builds</b></summary>
-<br/>
-
-- **🔍 onion-keyword-crawler**: OSINT / threat-intel tool that searches multiple .onion engines, then recursively crawls keyword-relevant pages, with incremental JSON persistence so interrupted runs lose nothing. Built for authorized research.
-- **🛡️ Malware-analysis-system**: Feature-based ML detector with 20+ engineered features and scoring-based prioritization (Scikit-learn, MySQL).
-- **👄 Lip_Net**: Deep-learning notebook exploring lip reading from video.
-
-</details>
-
-<br/>
-
-## 🛠️ Stack
-
-<div align="center">
-
-**Languages & Data**
-
-!Python (→ img.shields.io)
-!C++ (→ img.shields.io)
-!SQL (→ img.shields.io)
-!TypeScript (→ img.shields.io)
-!Pandas (→ img.shields.io)
-!NumPy (→ img.shields.io)
-!DuckDB (→ img.shields.io)
-!Neo4j (→ img.shields.io)
-
-**AI / ML**
-
-!PyTorch (→ img.shields.io)
-!TensorFlow (→ img.shields.io)
-!scikit-learn (→ img.shields.io)
-!LangChain (→ img.shields.io)
-!LangGraph (→ img.shields.io)
-!Ollama (→ img.shields.io)
-!Gemini (→ img.shields.io)
-!FastAPI (→ img.shields.io)
-!MLflow (→ img.shields.io)
-!Docker (→ img.shields.io)
-!Kubernetes (→ img.shields.io)
-!DVC (→ img.shields.io)
-!Weights & Biases (→ img.shields.io)
-!GitHub Actions (→ img.shields.io)
-
-RAG Corrective RAG LLM Evaluation Groundedness Checking Prompt Engineering Vector DBs NLP Bayesian Inference
-
-**Product & Tools**
-
-!Jira (→ img.shields.io)
-!Confluence (→ img.shields.io)
-!Figma (→ img.shields.io)
-!Notion (→ img.shields.io)
-!Postman (→ img.shields.io)
-!Power BI (→ img.shields.io)
-!Git (→ img.shields.io)
-!Jupyter (→ img.shields.io)
-!VS Code (→ img.shields.io)
-
-Roadmapping PRDs MVP Scoping Market Sizing Competitive Analysis User Research Agile / Scrum
-
-</div>
-
-<br/>
-
-## 📊 Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=vVIBHORj&theme=tokyonight&hide_border=true&background=0d1117&ring=8b5cf6&fire=a78bfa&currStreakLabel=a78bfa" alt="GitHub streak"/>
-
-</div>
-
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=vVIBHORj&style=flat-square&color=8b5cf6&label=PROFILE+VIEWS" alt="Profile views"/>
-</div>
-
-<br/>
-
-## 🧩 Currently
-
-+ Building: local-first AI systems that don't hallucinate quietly
-+ Shipping: SatView (satellite lookup on free data) and Book Scene (books as ASCII art)
-+ Exploring: LLM routing, evaluation and cost-quality tradeoffs
-+ Learning: how great AI products get scoped, measured and shipped
-+ Open to: AI/ML engineering and AI product roles
-<br/>
-
-<div align="center">
-
-<sub>
-
-☕ coffee → code  ·  💡 idea → prototype  ·  🐛 bug → lesson  ·  🚀 project → product
-</sub>
-
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:8b5cf6,50:5b21b6,100:0d1117&section=footer" width="100%" alt="footer"/>
+<p align="center"><img src="assets/retro/eye.svg" height="64" align="middle" alt="An ornate golden eye whose pupil slowly widens"> &nbsp; <img src="https://komarev.com/ghpvc/?username=vVIBHORj&style=for-the-badge&color=ff5c3e&label=views" height="36" align="middle" alt="Profile views"></p>

@@ -1,0 +1,26 @@
+name: Refresh profile stats
+
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build_stats.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit if the cards changed
+        run: |
+          git add assets/retro/contributions.svg assets/retro/stats.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile stats"
+          git push
